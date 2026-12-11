@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studybuddy"
+version = "0.2.0"
+description = "Hybrid RAG copilot for technical documentation, research papers, and study notes."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pydantic-settings>=2.6",
+    "pymupdf>=1.25",
+    "pymupdf4llm>=0.0.17",
+    "qdrant-client>=1.12",
+    "fastembed>=0.5",
+    "rank-bm25>=0.2.2",
+    "flashrank>=0.2.10",
+    "groq>=0.18",
+    "google-genai>=1.0",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "streamlit>=1.40",
+    "python-multipart>=0.0.12",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"

@@ -1,0 +1,24 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & local runtime data
+.env
+data/*.db
+data/*.db-*
+data/qdrant_db/
+data/showcase_corpus/ml_papers/
+
+# Local workflow & handoff notes
+.agents/
+AGENTS.md
+GEMINI.md
+docs/PROGRESS.md
+docs/superpowers/
