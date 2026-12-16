@@ -12,8 +12,8 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     # External LLM & Vision API keys (loaded from environment / .env)
-    groq_api_key: str = ""
-    gemini_api_key: str = ""
+    groq_api_key: str | None = None
+    gemini_api_key: str | None = None
 
     # LLM and Vision model identifiers
     groq_default_model: str = "llama-3.1-8b-instant"
